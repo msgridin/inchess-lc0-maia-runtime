@@ -1,0 +1,15 @@
+{
+  "name": "inchess-lc0-maia-runtime",
+  "version": "0.29.0-zerofish.0.0.40-inchess.1",
+  "private": false,
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "validate": "node scripts/validate-manifest.mjs && node scripts/validate-runtime.mjs",
+    "validate:manifest": "node scripts/validate-manifest.mjs",
+    "validate:runtime": "node scripts/validate-runtime.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.60.0"
+  }
+}

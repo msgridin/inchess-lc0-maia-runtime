@@ -1,0 +1,79 @@
+{
+  "id": "maia-1900",
+  "displayName": "Maia 1900",
+  "version": "0.29.0-zerofish.0.0.40-inchess.1",
+  "protocol": "uci",
+  "runtime": "browser-worker",
+  "purpose": "human-like-prediction",
+  "engineBase": "lc0",
+  "license": {
+    "type": "AGPL-3.0-or-later overall; GPL-3.0 components",
+    "licenseFile": "/runtime/maia-1900/LICENSE.txt",
+    "gplLicenseFile": "/runtime/maia-1900/LICENSE.GPL-3.0.txt",
+    "noticeFile": "/runtime/maia-1900/NOTICE.txt"
+  },
+  "source": {
+    "lc0Repository": "https://github.com/LeelaChessZero/lc0",
+    "lc0Version": "v0.29.0+zerofish",
+    "lc0Commit": "afdd67c2186f1f29893d495750661a871f7aa9ac",
+    "lc0SourceArchive": "https://github.com/LeelaChessZero/lc0/archive/refs/tags/v0.29.0.tar.gz",
+    "lc0LatestStableChecked": {
+      "version": "v0.32.1",
+      "commit": "fd71a2d921b689c5f479d3227c3806c8e272d9c5",
+      "release": "https://github.com/LeelaChessZero/lc0/releases/tag/v0.32.1",
+      "checkedAt": "2026-06-28"
+    },
+    "zerofishRepository": "https://github.com/lichess-org/zerofish",
+    "zerofishVersion": "0.0.40",
+    "zerofishCommit": "c2934bb579d8a167ae99297584b5ba15e3583664",
+    "zerofishSourceArchive": "https://registry.npmjs.org/@lichess-org/zerofish/-/zerofish-0.0.40.tgz",
+    "zerofishSourceArchiveSha256": "3f762c90403aa0b2b76ece227b242cde6a4e42482246a2545df02283861c1d9d",
+    "maiaRepository": "https://github.com/CSSLab/maia-chess",
+    "maiaCommit": "749204cf5979ce7f8b0412e804a4ee7c83c49ff8",
+    "maiaWeightsUrl": "https://raw.githubusercontent.com/CSSLab/maia-chess/749204cf5979ce7f8b0412e804a4ee7c83c49ff8/maia_weights/maia-1900.pb.gz",
+    "maiaWeightsGitBlobSha": "52d22a8213ac82ffd4f9258c41f8dff8a4a00282",
+    "stockfishRepository": "https://github.com/official-stockfish/Stockfish",
+    "stockfishRef": "SF_classical",
+    "stockfishCommit": "9587eeeb5ed29f834d4f956b92e0e732877c47a7",
+    "buildInstructions": "/runtime/maia-1900/BUILD.md",
+    "publishedRuntime": {
+      "repository": "https://github.com/msgridin/inchess-lc0-maia-runtime",
+      "release": "https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/maia-1900-lc0-0.29.0-zerofish-0.0.40-inchess.1",
+      "tag": "maia-1900-lc0-0.29.0-zerofish-0.0.40-inchess.1",
+      "commit": "tag-target"
+    }
+  },
+  "assets": {
+    "worker": "/runtime/maia-1900/lc0.js",
+    "engineScript": "/runtime/maia-1900/lc0-engine.js",
+    "wasm": "/runtime/maia-1900/lc0.wasm",
+    "weights": "/runtime/maia-1900/maia-1900.pb.gz"
+  },
+  "weights": {
+    "name": "maia-1900.pb.gz",
+    "source": "https://raw.githubusercontent.com/CSSLab/maia-chess/749204cf5979ce7f8b0412e804a4ee7c83c49ff8/maia_weights/maia-1900.pb.gz",
+    "hash": "sha256:e2f565f42d7cd9f122557e6dc4eb84e5bbaedceda1d404dc485d3611c7c97a12",
+    "sizeBytes": 1262607,
+    "decompressedSizeBytes": 1738564,
+    "license": "GPL-3.0"
+  },
+  "capabilities": {
+    "weights": true,
+    "nodes": true,
+    "multiPv": false
+  },
+  "defaultOptions": {
+    "WeightsFile": "maia-1900.pb.gz",
+    "Backend": "eigen",
+    "Threads": 1
+  },
+  "defaultGo": {
+    "nodes": 1
+  },
+  "checksums": {
+    "lc0.js": "sha256:9c1af09b31c6cb7c76a216dba53695ec80d442af0c91405c9720daa423d82e33",
+    "lc0-engine.js": "sha256:92814f0aa6ad1e8a11518493c31ba21766efc69654a3729670f82c770ec1792d",
+    "lc0.wasm": "sha256:9f240e9175b8f449cc2b3f9e9ccd3bf01f6923d3de81c49f3d75f1bbda1331df",
+    "maia-1900.pb.gz": "sha256:e2f565f42d7cd9f122557e6dc4eb84e5bbaedceda1d404dc485d3611c7c97a12"
+  }
+}
