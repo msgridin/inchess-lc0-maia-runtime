@@ -10,7 +10,6 @@ const ratings = [1100, 1300, 1500, 1700, 1900];
 const runtimeVersion = "0.29.0-zerofish.0.0.40-inchess.2";
 const releaseTag = "maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.1";
 const releaseUrl = `https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/${releaseTag}`;
-const releaseCommit = "c7e09e2da3df4c12ac86a33ad2a19f515d193923";
 const runtimeRepository = "https://github.com/msgridin/inchess-lc0-maia-runtime";
 const checkedAt = "2026-07-02";
 
@@ -412,8 +411,7 @@ function manifestFor(rating, metadata, checksums) {
       publishedRuntime: {
         repository: runtimeRepository,
         release: releaseUrl,
-        tag: releaseTag,
-        commit: releaseCommit
+        tag: releaseTag
       }
     },
     assets: {

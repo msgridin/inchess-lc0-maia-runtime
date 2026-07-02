@@ -9,7 +9,6 @@ const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".."
 const ratings = [1100, 1300, 1500, 1700, 1900];
 const runtimeVersion = "0.29.0-zerofish.0.0.40-inchess.2";
 const releaseTag = "maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.1";
-const releaseCommit = "c7e09e2da3df4c12ac86a33ad2a19f515d193923";
 const runtimeRepository = "https://github.com/msgridin/inchess-lc0-maia-runtime";
 const maiaRepository = "https://github.com/CSSLab/maia-chess";
 const maiaCommit = "749204cf5979ce7f8b0412e804a4ee7c83c49ff8";
@@ -281,7 +280,13 @@ async function validateManifestForRating(rating) {
   assertEqual(manifest.source.runtimeRepository, runtimeRepository, "manifest.source.runtimeRepository");
   assertEqual(manifest.source.runtimeReleaseTag, releaseTag, "manifest.source.runtimeReleaseTag");
   assertEqual(manifest.source.runtimeVersion, runtimeVersion, "manifest.source.runtimeVersion");
-  assertEqual(manifest.source.publishedRuntime?.commit, releaseCommit, "manifest.source.publishedRuntime.commit");
+  assertEqual(manifest.source.publishedRuntime?.tag, releaseTag, "manifest.source.publishedRuntime.tag");
+  assertEqual(manifest.source.publishedRuntime?.repository, runtimeRepository, "manifest.source.publishedRuntime.repository");
+
+  if ("commit" in manifest.source.publishedRuntime) {
+    fail("manifest.source.publishedRuntime.commit must be omitted because it cannot self-reference the release commit");
+  }
+
   assertEqual(manifest.source.lc0Version, "v0.29.0+zerofish", "manifest.source.lc0Version");
   assertEqual(manifest.source.lc0Commit, "afdd67c2186f1f29893d495750661a871f7aa9ac", "manifest.source.lc0Commit");
   assertEqual(manifest.source.zerofishVersion, "0.0.40", "manifest.source.zerofishVersion");
