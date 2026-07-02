@@ -41,11 +41,23 @@ for the Lc0 WASM engine and public `CSSLab/maia-chess` Maia 1900 weights.
    e2f565f42d7cd9f122557e6dc4eb84e5bbaedceda1d404dc485d3611c7c97a12
    ```
 
-4. Keep `lc0.js`, `manifest.json`, `LICENSE.txt`, `LICENSE.GPL-3.0.txt`,
-   `NOTICE.txt`, `SOURCE.txt`, `BUILD.md`, and `CHECKSUMS.sha256` available
-   with the runtime.
+   Expected git blob SHA:
 
-5. Run:
+   ```txt
+   52d22a8213ac82ffd4f9258c41f8dff8a4a00282
+   ```
+
+4. Keep `lc0.js`, `manifest.json`, `LICENSE.txt`,
+   `LICENSE.GPL-3.0.txt`, `NOTICE.txt`, `SOURCE.txt`, `BUILD.md`,
+   and `CHECKSUMS.sha256` available with the runtime.
+
+5. Regenerate manifests, notices, source files, build notes, and checksums:
+
+   ```bash
+   node scripts/generate-runtime-files.mjs
+   ```
+
+6. Run:
 
    ```bash
    npm run validate

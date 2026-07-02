@@ -1,9 +1,17 @@
 # Notices
 
-This repository redistributes public browser runtime assets and model weights
-for Inchess license-compliance and runtime delivery.
+This repository redistributes public browser runtime assets and Maia model
+weights for Inchess license-compliance and runtime delivery.
 
 No private Inchess code is included.
+
+Included Maia ratings:
+
+- Maia 1100
+- Maia 1300
+- Maia 1500
+- Maia 1700
+- Maia 1900
 
 Components:
 
@@ -14,5 +22,17 @@ Components:
   https://github.com/official-stockfish/Stockfish
 
 The distributed browser runtime uses `@lichess-org/zerofish@0.0.40`, which is
-licensed `AGPL-3.0-or-later`. Lc0, Maia, and Stockfish components are GPL-family
-components; exact provenance is in `runtime/maia-1900/SOURCE.txt`.
+licensed `AGPL-3.0-or-later`. Its underlying UCI engine reports
+`Lc0 v0.29.0+zerofish`.
+
+The Maia weights are pinned to CSSLab/maia-chess commit:
+
+```txt
+749204cf5979ce7f8b0412e804a4ee7c83c49ff8
+```
+
+Lc0, Maia, and Stockfish components are GPL-family components. Exact source
+URLs, commits, Git blob SHAs, SHA-256 checksums, compressed sizes,
+decompressed sizes, and build notes are recorded in each
+`runtime/maia-XXXX/SOURCE.txt`, `runtime/maia-XXXX/BUILD.md`, and
+`runtime/maia-XXXX/manifest.json`.

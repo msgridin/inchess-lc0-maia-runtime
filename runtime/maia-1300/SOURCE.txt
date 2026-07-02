@@ -1,0 +1,94 @@
+Maia 1300 Lc0 browser runtime source provenance
+
+Date: 2026-07-02
+
+Published runtime repository:
+https://github.com/msgridin/inchess-lc0-maia-runtime
+
+Runtime version:
+0.29.0-zerofish.0.0.40-inchess.2
+
+Runtime release tag planned for this package:
+maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.1
+
+Runtime release URL:
+https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.1
+
+Browser runtime assets:
+
+- runtime/maia-1300/lc0.js
+  Generic Inchess wrapper in this repository. It reads the local manifest.json,
+  accepts UCI command strings via postMessage, forwards them to the zerofish
+  Lc0 UCI bridge, and reports the manifest displayName as the UCI id name.
+  SHA-256: ca2f83d62e60ccd52f4ea1e56794a6a5fa0371b1e331ac28a2b115edd56c9373
+
+- runtime/maia-1300/lc0-engine.js
+  Copied from @lichess-org/zerofish@0.0.40:
+  package/dist/zerofishEngine.js
+  SHA-256: 92814f0aa6ad1e8a11518493c31ba21766efc69654a3729670f82c770ec1792d
+
+- runtime/maia-1300/lc0.wasm
+  Copied from @lichess-org/zerofish@0.0.40:
+  package/dist/zerofishEngine.wasm
+  SHA-256: 9f240e9175b8f449cc2b3f9e9ccd3bf01f6923d3de81c49f3d75f1bbda1331df
+
+- runtime/maia-1300/maia-1300.pb.gz
+  Copied from CSSLab/maia-chess:
+  maia_weights/maia-1300.pb.gz
+  URL:
+  https://raw.githubusercontent.com/CSSLab/maia-chess/749204cf5979ce7f8b0412e804a4ee7c83c49ff8/maia_weights/maia-1300.pb.gz
+  Repository:
+  https://github.com/CSSLab/maia-chess
+  Commit:
+  749204cf5979ce7f8b0412e804a4ee7c83c49ff8
+  Git blob SHA: 97181c6cc59de5a2d0c2d6a0fe1eb440cf76d7f2
+  SHA-256: 36195f87bf4761834baa0bf87472b18509a7261a9d7d6f1a8443261369a733f2
+  Size: 1244431 bytes compressed, 1738564 bytes decompressed
+  License: GPL-3.0
+
+Upstream checks:
+
+- Lc0 repository:
+  https://github.com/LeelaChessZero/lc0
+- Lc0 browser runtime source used by zerofish:
+  tag v0.29.0, commit afdd67c2186f1f29893d495750661a871f7aa9ac
+- Lc0 source archive:
+  https://github.com/LeelaChessZero/lc0/archive/refs/tags/v0.29.0.tar.gz
+- Lc0 latest stable checked:
+  tag v0.32.1, commit fd71a2d921b689c5f479d3227c3806c8e272d9c5,
+  release https://github.com/LeelaChessZero/lc0/releases/tag/v0.32.1
+- Lc0 latest stable checked at:
+  2026-07-02
+- Lc0 license metadata checked through GitHub API:
+  GPL-3.0
+
+- zerofish repository:
+  https://github.com/lichess-org/zerofish
+- zerofish npm package:
+  https://registry.npmjs.org/@lichess-org/zerofish/-/zerofish-0.0.40.tgz
+- zerofish package SHA-256:
+  3f762c90403aa0b2b76ece227b242cde6a4e42482246a2545df02283861c1d9d
+- zerofish package size:
+  336206 bytes
+- zerofish commit:
+  c2934bb579d8a167ae99297584b5ba15e3583664
+- zerofish license:
+  AGPL-3.0-or-later
+
+- Maia repository:
+  https://github.com/CSSLab/maia-chess
+- Maia commit checked:
+  749204cf5979ce7f8b0412e804a4ee7c83c49ff8
+- Maia weights URL:
+  https://raw.githubusercontent.com/CSSLab/maia-chess/749204cf5979ce7f8b0412e804a4ee7c83c49ff8/maia_weights/maia-1300.pb.gz
+- Maia weights git blob SHA:
+  97181c6cc59de5a2d0c2d6a0fe1eb440cf76d7f2
+- Maia license metadata checked through GitHub API:
+  GPL-3.0
+
+- Stockfish repository:
+  https://github.com/official-stockfish/Stockfish
+- Stockfish ref used by zerofish fetchSources.sh:
+  SF_classical
+- Stockfish commit for that ref:
+  9587eeeb5ed29f834d4f956b92e0e732877c47a7

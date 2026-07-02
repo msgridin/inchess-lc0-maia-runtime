@@ -4,7 +4,8 @@ import path from "node:path";
 import { pathToFileURL, fileURLToPath } from "node:url";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const validationFen = "8/8/8/8/8/8/4K3/4k3 w - - 0 1";
+const ratings = [1100, 1300, 1500, 1700, 1900];
+const validationFen = "8/8/8/8/8/8/4K3/6k1 w - - 0 1";
 
 async function importPlaywright() {
   try {
@@ -99,74 +100,97 @@ try {
   const page = await browser.newPage();
   await page.goto(`http://127.0.0.1:${port}/`);
 
-  const result = await page.evaluate(async (fen) => {
-    const worker = new Worker("/runtime/maia-1900/lc0.js", { type: "module" });
-    const lines = [];
-    const errors = [];
+  const result = await page.evaluate(async ({ fen, ratings }) => {
+    const validateRating = async (rating) => {
+      const worker = new Worker(`/runtime/maia-${rating}/lc0.js`, { type: "module" });
+      const lines = [];
+      const errors = [];
 
-    worker.onmessage = (event) => {
-      lines.push(String(event.data));
-    };
+      worker.onmessage = (event) => {
+        lines.push(String(event.data));
+      };
 
-    worker.onerror = (event) => {
-      errors.push(event.message);
-    };
+      worker.onerror = (event) => {
+        errors.push(event.message);
+      };
 
-    const waitFor = async (predicate, label, timeoutMs = 60000) => {
-      const start = performance.now();
+      const waitFor = async (predicate, label, timeoutMs = 60000) => {
+        const start = performance.now();
 
-      while (performance.now() - start < timeoutMs) {
-        const line = lines.find(predicate);
+        while (performance.now() - start < timeoutMs) {
+          const line = lines.find(predicate);
 
-        if (line) {
-          return line;
+          if (line) {
+            return line;
+          }
+
+          if (errors.length > 0) {
+            throw new Error(`${label} failed for Maia ${rating}: ${errors.join("; ")}`);
+          }
+
+          await new Promise((resolve) => setTimeout(resolve, 20));
         }
 
-        if (errors.length > 0) {
-          throw new Error(`${label} failed: ${errors.join("; ")}`);
-        }
+        throw new Error(`${label} timed out for Maia ${rating}. Last lines: ${lines.slice(-25).join(" | ")}`);
+      };
 
-        await new Promise((resolve) => setTimeout(resolve, 20));
+      try {
+        worker.postMessage("uci");
+        const uciName = await waitFor((line) => line === `id name Maia ${rating}`, "uci id name");
+        await waitFor((line) => line === "uciok", "uci");
+
+        worker.postMessage("isready");
+        await waitFor((line) => line === "readyok", "isready");
+
+        worker.postMessage("ucinewgame");
+        worker.postMessage(`position fen ${fen}`);
+        worker.postMessage("go nodes 1");
+        const bestmove = await waitFor((line) => line.startsWith("bestmove "), "bestmove");
+
+        worker.postMessage("stop");
+        worker.postMessage("quit");
+
+        return {
+          rating,
+          bestmove,
+          uciName,
+          lineCount: lines.length
+        };
+      } finally {
+        worker.terminate();
       }
-
-      throw new Error(`${label} timed out. Last lines: ${lines.slice(-25).join(" | ")}`);
     };
 
-    worker.postMessage("uci");
-    await waitFor((line) => line === "uciok", "uci");
+    const results = [];
 
-    worker.postMessage("isready");
-    await waitFor((line) => line === "readyok", "isready");
-
-    worker.postMessage("ucinewgame");
-    worker.postMessage(`position fen ${fen}`);
-    worker.postMessage("go nodes 1");
-    const bestmove = await waitFor((line) => line.startsWith("bestmove "), "bestmove");
-
-    worker.postMessage("stop");
-    worker.postMessage("quit");
+    for (const rating of ratings) {
+      results.push(await validateRating(rating));
+    }
 
     return {
       crossOriginIsolated,
-      bestmove,
-      uciName: lines.find((line) => line.startsWith("id name ")),
-      lineCount: lines.length,
-      lines
+      results
     };
-  }, validationFen);
+  }, { fen: validationFen, ratings });
 
   if (!result.crossOriginIsolated) {
     throw new Error("Validation page was not cross-origin isolated");
   }
 
-  if (!/^bestmove [a-h][1-8][a-h][1-8][qrbn]?$/.test(result.bestmove)) {
-    throw new Error(`Invalid bestmove line: ${result.bestmove}`);
+  for (const entry of result.results) {
+    if (entry.uciName !== `id name Maia ${entry.rating}`) {
+      throw new Error(`Invalid UCI id for Maia ${entry.rating}: ${entry.uciName}`);
+    }
+
+    if (!/^bestmove [a-h][1-8][a-h][1-8][qrbn]?$/.test(entry.bestmove)) {
+      throw new Error(`Invalid bestmove line for Maia ${entry.rating}: ${entry.bestmove}`);
+    }
   }
 
   console.log("Runtime validation succeeded.");
-  console.log(`Verified UCI id: ${result.uciName}`);
-  console.log(`Verified bestmove: ${result.bestmove}`);
-  console.log(`Verified line count: ${result.lineCount}`);
+  for (const entry of result.results) {
+    console.log(`Verified Maia ${entry.rating}: ${entry.uciName}; ${entry.bestmove}; ${entry.lineCount} lines`);
+  }
 } finally {
   await browser.close();
   await new Promise((resolve) => server.close(resolve));
