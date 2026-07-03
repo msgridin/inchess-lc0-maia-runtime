@@ -8,9 +8,13 @@ No private Inchess code is included.
 Included Maia ratings:
 
 - Maia 1100
+- Maia 1200
 - Maia 1300
+- Maia 1400
 - Maia 1500
+- Maia 1600
 - Maia 1700
+- Maia 1800
 - Maia 1900
 
 Components:

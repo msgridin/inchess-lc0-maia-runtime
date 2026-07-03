@@ -1,6 +1,6 @@
 Maia 1500 Lc0 browser runtime source provenance
 
-Date: 2026-07-02
+Date: 2026-07-03
 
 Published runtime repository:
 https://github.com/msgridin/inchess-lc0-maia-runtime
@@ -9,10 +9,10 @@ Runtime version:
 0.29.0-zerofish.0.0.40-inchess.2
 
 Runtime release tag planned for this package:
-maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.1
+maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.2
 
 Runtime release URL:
-https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.1
+https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.2
 
 Browser runtime assets:
 
@@ -58,7 +58,7 @@ Upstream checks:
   tag v0.32.1, commit fd71a2d921b689c5f479d3227c3806c8e272d9c5,
   release https://github.com/LeelaChessZero/lc0/releases/tag/v0.32.1
 - Lc0 latest stable checked at:
-  2026-07-02
+  2026-07-03
 - Lc0 license metadata checked through GitHub API:
   GPL-3.0
 

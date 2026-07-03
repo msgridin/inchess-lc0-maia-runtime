@@ -1,6 +1,6 @@
 Maia 1300 Lc0 browser runtime notice
 
-Date of provenance note: 2026-07-02
+Date of provenance note: 2026-07-03
 
 This directory redistributes a browser Worker wrapper, a public zerofish
 Lc0/Stockfish WASM build, and Maia 1300 weights.
@@ -19,7 +19,7 @@ Lc0:
 - Runtime source commit: afdd67c2186f1f29893d495750661a871f7aa9ac
 - The browser engine reports: Lc0 v0.29.0+zerofish
 - Latest stable checked separately: v0.32.1, commit fd71a2d921b689c5f479d3227c3806c8e272d9c5
-- Latest stable checked at: 2026-07-02
+- Latest stable checked at: 2026-07-03
 
 Maia:
 - Repository: https://github.com/CSSLab/maia-chess

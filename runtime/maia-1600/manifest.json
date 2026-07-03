@@ -1,0 +1,97 @@
+{
+  "id": "maia-1600",
+  "displayName": "Maia 1600",
+  "version": "0.29.0-zerofish.0.0.40-inchess.2",
+  "protocol": "uci",
+  "runtime": "browser-worker",
+  "workerType": "module",
+  "purpose": "human-like-prediction",
+  "engineBase": "lc0",
+  "license": {
+    "type": "AGPL-3.0-or-later overall; GPL-3.0 components",
+    "overall": "AGPL-3.0-or-later",
+    "components": [
+      "GPL-3.0"
+    ],
+    "licenseFile": "/runtime/maia-1600/LICENSE.txt",
+    "gplLicenseFile": "/runtime/maia-1600/LICENSE.GPL-3.0.txt",
+    "noticeFile": "/runtime/maia-1600/NOTICE.txt",
+    "sourceFile": "/runtime/maia-1600/SOURCE.txt",
+    "buildFile": "/runtime/maia-1600/BUILD.md"
+  },
+  "source": {
+    "runtimeRepository": "https://github.com/msgridin/inchess-lc0-maia-runtime",
+    "runtimeReleaseTag": "maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.2",
+    "runtimeRelease": "https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.2",
+    "runtimeVersion": "0.29.0-zerofish.0.0.40-inchess.2",
+    "lc0Repository": "https://github.com/LeelaChessZero/lc0",
+    "lc0Version": "v0.29.0+zerofish",
+    "lc0Commit": "afdd67c2186f1f29893d495750661a871f7aa9ac",
+    "lc0SourceArchive": "https://github.com/LeelaChessZero/lc0/archive/refs/tags/v0.29.0.tar.gz",
+    "lc0LatestStableChecked": {
+      "version": "v0.32.1",
+      "commit": "fd71a2d921b689c5f479d3227c3806c8e272d9c5",
+      "release": "https://github.com/LeelaChessZero/lc0/releases/tag/v0.32.1",
+      "checkedAt": "2026-07-03"
+    },
+    "zerofishRepository": "https://github.com/lichess-org/zerofish",
+    "zerofishVersion": "0.0.40",
+    "zerofishCommit": "c2934bb579d8a167ae99297584b5ba15e3583664",
+    "zerofishSourceArchive": "https://registry.npmjs.org/@lichess-org/zerofish/-/zerofish-0.0.40.tgz",
+    "zerofishSourceArchiveSha256": "3f762c90403aa0b2b76ece227b242cde6a4e42482246a2545df02283861c1d9d",
+    "maiaRepository": "https://github.com/CSSLab/maia-chess",
+    "maiaCommit": "749204cf5979ce7f8b0412e804a4ee7c83c49ff8",
+    "maiaWeightsUrl": "https://raw.githubusercontent.com/CSSLab/maia-chess/749204cf5979ce7f8b0412e804a4ee7c83c49ff8/maia_weights/maia-1600.pb.gz",
+    "maiaWeightsGitBlobSha": "a5fcec728608025a35d5c06c1db3559fc2b39562",
+    "stockfishRepository": "https://github.com/official-stockfish/Stockfish",
+    "stockfishRef": "SF_classical",
+    "stockfishCommit": "9587eeeb5ed29f834d4f956b92e0e732877c47a7",
+    "buildInstructions": "/runtime/maia-1600/BUILD.md",
+    "publishedRuntime": {
+      "repository": "https://github.com/msgridin/inchess-lc0-maia-runtime",
+      "release": "https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.2",
+      "tag": "maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.2"
+    }
+  },
+  "assets": {
+    "worker": "/runtime/maia-1600/lc0.js",
+    "engineScript": "/runtime/maia-1600/lc0-engine.js",
+    "wasm": "/runtime/maia-1600/lc0.wasm",
+    "weights": "/runtime/maia-1600/maia-1600.pb.gz"
+  },
+  "weights": {
+    "name": "maia-1600.pb.gz",
+    "source": "https://raw.githubusercontent.com/CSSLab/maia-chess/749204cf5979ce7f8b0412e804a4ee7c83c49ff8/maia_weights/maia-1600.pb.gz",
+    "repository": "https://github.com/CSSLab/maia-chess",
+    "commit": "749204cf5979ce7f8b0412e804a4ee7c83c49ff8",
+    "gitBlobSha": "a5fcec728608025a35d5c06c1db3559fc2b39562",
+    "hash": "sha256:d2c9e5948581acf4b9fc0b1e720c5dc0fe64ce80cfc4a239d3f8a42e1176c876",
+    "sizeBytes": 1313870,
+    "decompressedSizeBytes": 1738564,
+    "license": "GPL-3.0"
+  },
+  "capabilities": {
+    "weights": true,
+    "nodes": true,
+    "multiPv": false
+  },
+  "defaultOptions": {
+    "WeightsFile": "maia-1600.pb.gz",
+    "Backend": "eigen",
+    "Threads": 1
+  },
+  "defaultGo": {
+    "nodes": 1
+  },
+  "checksums": {
+    "lc0.js": "sha256:ca2f83d62e60ccd52f4ea1e56794a6a5fa0371b1e331ac28a2b115edd56c9373",
+    "lc0-engine.js": "sha256:92814f0aa6ad1e8a11518493c31ba21766efc69654a3729670f82c770ec1792d",
+    "lc0.wasm": "sha256:9f240e9175b8f449cc2b3f9e9ccd3bf01f6923d3de81c49f3d75f1bbda1331df",
+    "maia-1600.pb.gz": "sha256:d2c9e5948581acf4b9fc0b1e720c5dc0fe64ce80cfc4a239d3f8a42e1176c876",
+    "LICENSE.txt": "sha256:4df3c306dddaaf4baffdff5ca820cc679ac8cd6dc263c6a74517783e42fa7a3b",
+    "LICENSE.GPL-3.0.txt": "sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "NOTICE.txt": "sha256:b7621f02d5f82a9922b614f3f6861f4991fc5c5b1b75f76d41bb6924ca902153",
+    "SOURCE.txt": "sha256:d88ddb609480c7c5216887ecef546a55f1c8a4f830e141989aa0b9924bf82f3b",
+    "BUILD.md": "sha256:1d1d8b20457ab603eabd3cb903ef82862dd67c688fb39f4845cf95810863556e"
+  }
+}

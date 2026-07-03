@@ -4,8 +4,8 @@
   "protocol": "uci",
   "runtime": "browser-worker",
   "workerType": "module",
-  "releaseTag": "maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.1",
-  "releaseUrl": "https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.1",
+  "releaseTag": "maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.2",
+  "releaseUrl": "https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.2",
   "defaultGo": {
     "nodes": 1
   },
@@ -24,6 +24,19 @@
       }
     },
     {
+      "id": "maia-1200",
+      "displayName": "Maia 1200",
+      "version": "0.29.0-zerofish.0.0.40-inchess.2",
+      "manifest": "/runtime/maia-1200/manifest.json",
+      "weights": {
+        "name": "maia-1200.pb.gz",
+        "sha256": "ead4ba953f233ae732999ebc1e2b675378148527ebcfad2f0acbc5e4c224d98e",
+        "gitBlobSha": "64706a23a3e105d1a0e02e63e6ee9bee40bfdfe8",
+        "sizeBytes": 1249692,
+        "decompressedSizeBytes": 1738564
+      }
+    },
+    {
       "id": "maia-1300",
       "displayName": "Maia 1300",
       "version": "0.29.0-zerofish.0.0.40-inchess.2",
@@ -33,6 +46,19 @@
         "sha256": "36195f87bf4761834baa0bf87472b18509a7261a9d7d6f1a8443261369a733f2",
         "gitBlobSha": "97181c6cc59de5a2d0c2d6a0fe1eb440cf76d7f2",
         "sizeBytes": 1244431,
+        "decompressedSizeBytes": 1738564
+      }
+    },
+    {
+      "id": "maia-1400",
+      "displayName": "Maia 1400",
+      "version": "0.29.0-zerofish.0.0.40-inchess.2",
+      "manifest": "/runtime/maia-1400/manifest.json",
+      "weights": {
+        "name": "maia-1400.pb.gz",
+        "sha256": "d5353ea6766356dad2d28920c6692f37a5f30963767f1a3105d33b4d0af011e8",
+        "gitBlobSha": "4c2c9cccd28b362d40b35697dcd4062f12ed97c3",
+        "sizeBytes": 1328977,
         "decompressedSizeBytes": 1738564
       }
     },
@@ -50,6 +76,19 @@
       }
     },
     {
+      "id": "maia-1600",
+      "displayName": "Maia 1600",
+      "version": "0.29.0-zerofish.0.0.40-inchess.2",
+      "manifest": "/runtime/maia-1600/manifest.json",
+      "weights": {
+        "name": "maia-1600.pb.gz",
+        "sha256": "d2c9e5948581acf4b9fc0b1e720c5dc0fe64ce80cfc4a239d3f8a42e1176c876",
+        "gitBlobSha": "a5fcec728608025a35d5c06c1db3559fc2b39562",
+        "sizeBytes": 1313870,
+        "decompressedSizeBytes": 1738564
+      }
+    },
+    {
       "id": "maia-1700",
       "displayName": "Maia 1700",
       "version": "0.29.0-zerofish.0.0.40-inchess.2",
@@ -59,6 +98,19 @@
         "sha256": "d277eacd792d340a30abb464dc65127254e65cac57abca17facc469889b96478",
         "gitBlobSha": "ab4208a76eaf4ddca63df71664a2c38cd46c350e",
         "sizeBytes": 1313415,
+        "decompressedSizeBytes": 1738564
+      }
+    },
+    {
+      "id": "maia-1800",
+      "displayName": "Maia 1800",
+      "version": "0.29.0-zerofish.0.0.40-inchess.2",
+      "manifest": "/runtime/maia-1800/manifest.json",
+      "weights": {
+        "name": "maia-1800.pb.gz",
+        "sha256": "0031ad7c4256b1fd09fbebd28418d644d68b26cd2a45df4967ccf5c7ec9c4965",
+        "gitBlobSha": "431bb24159a55bf32fe46e724353d3556b8b3862",
+        "sizeBytes": 1289431,
         "decompressedSizeBytes": 1738564
       }
     },

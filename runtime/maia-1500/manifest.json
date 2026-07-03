@@ -21,8 +21,8 @@
   },
   "source": {
     "runtimeRepository": "https://github.com/msgridin/inchess-lc0-maia-runtime",
-    "runtimeReleaseTag": "maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.1",
-    "runtimeRelease": "https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.1",
+    "runtimeReleaseTag": "maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.2",
+    "runtimeRelease": "https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.2",
     "runtimeVersion": "0.29.0-zerofish.0.0.40-inchess.2",
     "lc0Repository": "https://github.com/LeelaChessZero/lc0",
     "lc0Version": "v0.29.0+zerofish",
@@ -32,7 +32,7 @@
       "version": "v0.32.1",
       "commit": "fd71a2d921b689c5f479d3227c3806c8e272d9c5",
       "release": "https://github.com/LeelaChessZero/lc0/releases/tag/v0.32.1",
-      "checkedAt": "2026-07-02"
+      "checkedAt": "2026-07-03"
     },
     "zerofishRepository": "https://github.com/lichess-org/zerofish",
     "zerofishVersion": "0.0.40",
@@ -49,8 +49,8 @@
     "buildInstructions": "/runtime/maia-1500/BUILD.md",
     "publishedRuntime": {
       "repository": "https://github.com/msgridin/inchess-lc0-maia-runtime",
-      "release": "https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.1",
-      "tag": "maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.1"
+      "release": "https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.2",
+      "tag": "maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.2"
     }
   },
   "assets": {
@@ -90,8 +90,8 @@
     "maia-1500.pb.gz": "sha256:35ab6f20421d59e1df3b17c5a5016947af4c6761368ef84044a9a9c7619a9a00",
     "LICENSE.txt": "sha256:4df3c306dddaaf4baffdff5ca820cc679ac8cd6dc263c6a74517783e42fa7a3b",
     "LICENSE.GPL-3.0.txt": "sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
-    "NOTICE.txt": "sha256:f445adcde765473fb9db73653daa13aebe19312ef7b6a909d01aca3123c8efbc",
-    "SOURCE.txt": "sha256:5aa271f76d4dfcd26ce8cdf2414e9cc80d18e25d7eb5503efd18391e4f2a3f4a",
+    "NOTICE.txt": "sha256:385e1d07e7e634d901125c7fadffd9e2222e962d4a95d5b7739138bb2f076089",
+    "SOURCE.txt": "sha256:6d8f78e055ce01a03d8a724a086407990934fa124b7c30024fb58d199153adbb",
     "BUILD.md": "sha256:b6bc9938b1c5633dd04d2015ee3cd6f01e2c63ad1d84501c9a4332ebc80a0de8"
   }
 }

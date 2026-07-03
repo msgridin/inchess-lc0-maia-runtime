@@ -19,9 +19,13 @@ go nodes 1
 The package includes:
 
 - `runtime/maia-1100`
+- `runtime/maia-1200`
 - `runtime/maia-1300`
+- `runtime/maia-1400`
 - `runtime/maia-1500`
+- `runtime/maia-1600`
 - `runtime/maia-1700`
+- `runtime/maia-1800`
 - `runtime/maia-1900`
 
 Each runtime directory contains:
@@ -74,9 +78,13 @@ Pinned commit:
 Included weight files:
 
 - `maia_weights/maia-1100.pb.gz`
+- `maia_weights/maia-1200.pb.gz`
 - `maia_weights/maia-1300.pb.gz`
+- `maia_weights/maia-1400.pb.gz`
 - `maia_weights/maia-1500.pb.gz`
+- `maia_weights/maia-1600.pb.gz`
 - `maia_weights/maia-1700.pb.gz`
+- `maia_weights/maia-1800.pb.gz`
 - `maia_weights/maia-1900.pb.gz`
 
 Each `manifest.json`, `SOURCE.txt`, and `CHECKSUMS.sha256` records the source

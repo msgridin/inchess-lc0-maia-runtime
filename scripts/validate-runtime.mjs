@@ -4,7 +4,7 @@ import path from "node:path";
 import { pathToFileURL, fileURLToPath } from "node:url";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const ratings = [1100, 1300, 1500, 1700, 1900];
+const ratings = [1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800, 1900];
 const validationFen = "8/8/8/8/8/8/4K3/6k1 w - - 0 1";
 
 async function importPlaywright() {

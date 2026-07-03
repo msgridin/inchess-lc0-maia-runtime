@@ -6,12 +6,12 @@ import { gunzipSync } from "node:zlib";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
-const ratings = [1100, 1300, 1500, 1700, 1900];
+const ratings = [1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800, 1900];
 const runtimeVersion = "0.29.0-zerofish.0.0.40-inchess.2";
-const releaseTag = "maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.1";
+const releaseTag = "maia-ratings-lc0-0.29.0-zerofish-0.0.40-inchess.2";
 const releaseUrl = `https://github.com/msgridin/inchess-lc0-maia-runtime/releases/tag/${releaseTag}`;
 const runtimeRepository = "https://github.com/msgridin/inchess-lc0-maia-runtime";
-const checkedAt = "2026-07-02";
+const checkedAt = "2026-07-03";
 
 const zerofish = {
   repository: "https://github.com/lichess-org/zerofish",
@@ -44,9 +44,13 @@ const maia = {
   license: "GPL-3.0",
   blobShaByRating: {
     1100: "10838269d236a981a3139d8377c28ce67fa19e99",
+    1200: "64706a23a3e105d1a0e02e63e6ee9bee40bfdfe8",
     1300: "97181c6cc59de5a2d0c2d6a0fe1eb440cf76d7f2",
+    1400: "4c2c9cccd28b362d40b35697dcd4062f12ed97c3",
     1500: "651551e2603c3efba9c6ded3b87da302c40722fb",
+    1600: "a5fcec728608025a35d5c06c1db3559fc2b39562",
     1700: "ab4208a76eaf4ddca63df71664a2c38cd46c350e",
+    1800: "431bb24159a55bf32fe46e724353d3556b8b3862",
     1900: "52d22a8213ac82ffd4f9258c41f8dff8a4a00282"
   }
 };
